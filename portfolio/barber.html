@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber Shop Project</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="barber.js"></script>
+</head>
+<body>
+    <section class="section1">
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#booking">Booking</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <main class="barber-main">
+        <header class="barber-hero">
+            <h1>Modern Barber Studio</h1>
+            <p>Clean fades, classic cuts, and a premium grooming experience.</p>
+            <button id="barber-cta" class="btn1">Book a Cut</button>
+        </header>
+
+        <section id="services" class="barber-section">
+            <h2>Services</h2>
+            <div class="barber-services">
+                <div class="barber-card">
+                    <h3>Classic Cut</h3>
+                    <p>Tailored haircut with razor finish and style.</p>
+                    <span class="price">$25</span>
+                </div>
+                <div class="barber-card">
+                    <h3>Beard Trim</h3>
+                    <p>Precision beard shaping and line‑up.</p>
+                    <span class="price">$18</span>
+                </div>
+                <div class="barber-card">
+                    <h3>Full Service</h3>
+                    <p>Haircut, beard trim, and hot towel treatment.</p>
+                    <span class="price">$40</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="barber-section">
+            <h2>Style Gallery</h2>
+            <div class="barber-gallery">
+                <div class="gallery-item active">Fade</div>
+                <div class="gallery-item">Classic</div>
+                <div class="gallery-item">Beard</div>
+            </div>
+        </section>
+
+        <section id="booking" class="barber-section">
+            <h2>Quick Booking</h2>
+            <form class="barber-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email" required>
+                <select id="service-select">
+                    <option value="Classic Cut">Classic Cut</option>
+                    <option value="Beard Trim">Beard Trim</option>
+                    <option value="Full Service">Full Service</option>
+                </select>
+                <button type="submit" class="btn1">Send Request</button>
+            </form>
+            <p id="booking-message" class="booking-message"></p>
+        </section>
+    </main>
+</body>
+</html>
+

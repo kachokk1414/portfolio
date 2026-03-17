@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Project</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="shop.js"></script>
+</head>
+<body>
+    <section class="section1">
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">Portfolio</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#cart">Cart</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <main class="shop-main">
+        <header class="shop-hero">
+            <h1>Minimal Storefront</h1>
+            <p>Simple, clean shop interface built with HTML, CSS, and JavaScript.</p>
+        </header>
+
+        <section id="products" class="shop-section">
+            <h2>Featured Products</h2>
+            <div class="shop-grid">
+                <div class="product-card" data-name="Wireless Headphones" data-price="79">
+                    <h3>Wireless Headphones</h3>
+                    <p>Noise‑cancelling with 20h battery life.</p>
+                    <span class="price">$79</span>
+                    <button class="btn1 add-to-cart">Add to Cart</button>
+                </div>
+                <div class="product-card" data-name="Smart Watch" data-price="99">
+                    <h3>Smart Watch</h3>
+                    <p>Track health, notifications, and more.</p>
+                    <span class="price">$99</span>
+                    <button class="btn1 add-to-cart">Add to Cart</button>
+                </div>
+                <div class="product-card" data-name="Desk Lamp" data-price="39">
+                    <h3>LED Desk Lamp</h3>
+                    <p>Warm light with adjustable brightness.</p>
+                    <span class="price">$39</span>
+                    <button class="btn1 add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="cart" class="shop-section">
+            <h2>Your Cart</h2>
+            <ul id="cart-list" class="cart-list"></ul>
+            <p id="cart-total" class="cart-total">Total: $0</p>
+        </section>
+    </main>
+</body>
+</html>
+
